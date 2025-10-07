@@ -1,4 +1,14 @@
-* {
-  margin: 0;
-  padding: 0;
+body { font-family: Arial, sans-serif; }
+.cos {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+article {
+  display: flex;
+  gap: 15px;
+}
+article img {
+  width: 150px;
+  border-radius: 8px;
 }
